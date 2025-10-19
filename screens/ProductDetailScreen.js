@@ -1,0 +1,18 @@
+import React from "react";
+import { View, Text, StyleSheet } from "react-native";
+
+export default function ProductDetailScreen({ route }) {
+  const { product } = route.params;
+
+  return (
+    <View style={styles.container}>
+      <Text style={styles.title}>{product.name}</Text>
+      <Text>{product.description}</Text>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: { flex: 1, justifyContent: "center", alignItems: "center", padding: 20 },
+  title: { fontSize: 22, fontWeight: "bold", marginBottom: 10 },
+});
